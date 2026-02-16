@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 class ActivityItem extends StatelessWidget {
@@ -8,6 +7,7 @@ class ActivityItem extends StatelessWidget {
   final String subtitle;
   final String time;
   final String? amount;
+  final VoidCallback? onTap;
 
   const ActivityItem({
     super.key,
@@ -17,6 +17,7 @@ class ActivityItem extends StatelessWidget {
     required this.subtitle,
     required this.time,
     this.amount,
+    this.onTap,
   });
 
   @override
@@ -46,7 +47,11 @@ class ActivityItem extends StatelessWidget {
               children: [
                 Text(
                   title,
-                  style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600),
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                  ),
                 ),
                 Text(
                   subtitle,
@@ -65,12 +70,11 @@ class ActivityItem extends StatelessWidget {
               if (amount != null)
                 Text(
                   amount!,
-                  style: const TextStyle(color: Colors.blue
-
-
-
-
-, fontSize: 13, fontWeight: FontWeight.bold),
+                  style: const TextStyle(
+                    color: Colors.blue,
+                    fontSize: 13,
+                    fontWeight: FontWeight.bold,
+                  ),
                 ),
             ],
           ),

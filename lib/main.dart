@@ -1,8 +1,10 @@
-import 'package:erp_app/views/dashboard_screen/dashboard_screen.dart';
+import 'package:erp_app/views/pages/dashboard_screen/dashboard_screen.dart';
+import 'package:erp_app/views/test.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const ProviderScope(child: MyApp()));
 }
 
 class MyApp extends StatelessWidget {
@@ -18,7 +20,9 @@ class MyApp extends StatelessWidget {
         scaffoldBackgroundColor: const Color(0xFF0B1221),
         useMaterial3: true,
       ),
-      home: const DashboardScreen(),
+      home: const
+      // HomeView()
+       DashboardScreen(),
     );
   }
 }
